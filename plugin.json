@@ -1,0 +1,11 @@
+{
+    "name": "ExamplePlugin",
+    "main": "ExamplePlugin\\Main",
+    "version": "0.1.0",
+    "api": ["1.0.0-alpha.1"],
+    "author": "TerrariZ",
+    "description": "Demonstrates configurable player chat and lifecycle hooks.",
+    "load": "POSTWORLD",
+    "depend": [],
+    "softdepend": []
+}
